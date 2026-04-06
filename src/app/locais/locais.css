@@ -1,0 +1,55 @@
+.why-choose-container {
+  padding: 60px 40px;
+  background-color: #fefefe; /* Um branco quase puro */
+  font-family: Arial, sans-serif; /* Ou a fonte que preferir */
+}
+
+.main-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #1A1A3A; /* Aquele azul escuro da Viatours */
+  margin-bottom: 50px;
+  text-align: left; /* Alinhado à esquerda como na foto */
+}
+
+/* O container que segura as 4 cartas. Usamos FLEX para alinhar */
+.features-grid {
+  display: flex;
+  justify-content: space-between; /* Espalha as cartas igualmente */
+  gap: 30px; /* Espaço entre as cartas */
+}
+
+.feature-card {
+  flex: 1; /* Faz cada carta ocupar o mesmo espaço disponível */
+  display: flex;
+  flex-direction: column; /* Conteúdo dentro da carta fica empilhado */
+  align-items: flex-start; /* Alinha tudo à esquerda dentro da carta */
+  text-align: left;
+}
+
+/* Estilizando a Imagem que vem do Assets */
+.feature-icon {
+  width: 60px; /* Tamanho do ícone */
+  height: 60px;
+  margin-bottom: 25px;
+  object-fit: contain; /* Garante que a imagem não distorça */
+  /* Se você usar um PNG preto, essa linha abaixo pinta de laranja! */
+  filter: drop-shadow(0 0 0 #EB662B) saturate(5) hue-rotate(15deg); 
+  /* Nota: a linha filter acima é um truque avançado para colorir PNGs. 
+     O ideal é já ter o ícone na cor correta ou usar SVG */
+}
+
+.feature-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1A1A3A;
+  margin-bottom: 15px;
+  margin-top: 0;
+}
+
+.feature-description {
+  font-size: 1rem;
+  color: #555; /* Um cinza mais suave para o texto longo */
+  line-height: 1.6; /* Melhora a leitura */
+  margin: 0;
+}

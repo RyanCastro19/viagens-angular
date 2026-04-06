@@ -1,0 +1,74 @@
+/* Container principal da barra */
+.navbar-container {
+  display: flex;
+  justify-content: space-between; /* Espalha as 3 partes igualmente */
+  align-items: center; /* Centraliza tudo verticalmente */
+  padding: 15px 40px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0; /* A linhazinha cinza embaixo */
+  font-family: Arial, sans-serif;
+}
+
+/* --- 1. Área da Logo --- */
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* Espaço entre o ícone e o texto */
+  color: #EB662B; /* A cor laranja exata da marca */
+}
+
+.logo-text {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.logo-icon {
+  font-size: 1.8rem;
+}
+
+/* --- 2. Área de Busca --- */
+.search-area {
+  flex-grow: 1; /* Permite que a busca cresça e ocupe o espaço livre */
+  margin: 0 40px;
+  max-width: 400px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px 15px;
+  border: none;
+  font-size: 1rem;
+  color: #555;
+  outline: none;
+}
+
+/* --- 3. Menu de Ações --- */
+.actions-area {
+  display: flex;
+  align-items: center;
+  gap: 24px; /* Espaço entre cada link */
+}
+
+.actions-area a {
+  text-decoration: none;
+  color: #1A1A3A; /* Azul escuro quase preto */
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+/* O Botão Laranja Bonitão */
+.login-btn {
+  background-color: #EB662B;
+  color: white;
+  border: none;
+  border-radius: 25px; /* Deixa as bordas arredondadas */
+  padding: 10px 24px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease; /* Efeito suave ao passar o mouse */
+}
+
+.login-btn:hover {
+  background-color: #cf5520; /* Laranja mais escuro no hover */
+}
